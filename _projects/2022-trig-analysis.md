@@ -9,27 +9,35 @@ image: /assets/images/function-graph.png
 imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
 ---
 
-> 📄 **Example page.** Replace all of it with your own project. The Latin text below is
-> filler, here to show what a finished page looks like.
+## Project Overview
 
-As part of a class project...Lorem ipsum dolor sit amet, consectetur adipiscing elit. Ut nec accumsan leo. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Pellentesque ornare orci enim, vitae vestibulum nibh rutrum in. Donec pharetra risus nec ipsum fringilla, et mattis tortor auctor. Duis tortor ante, posuere ut odio a, scelerisque interdum purus. Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+As part of ENGRD 2020: Statics and Mechanics of Solids at Cornell University, I designed a lightweight pedestrian truss bridge to span a narrow gorge in Ithaca, New York. The objective was to minimize the structural mass while supporting a pedestrian load of 30 kN, maintaining a minimum factor of safety of 2.0, and limiting vertical deflection to 25 mm.
 
+## Design Process
 
-Aenean faucibus luctus est, sed bibendum tellus. Nulla et magna urna. Morbi a ipsum sollicitudin, rhoncus risus volutpat, ultricies nunc. Quisque mollis finibus ante id imperdiet. Quisque vehicula elit sit amet felis facilisis fermentum.
+Throughout this project, I compared different truss configurations, materials, and cross-sectional geometries to determine an efficient structural design. I used static equilibrium, axial stress analysis, Euler buckling, and the unit-load method to evaluate the structural performance of the bridge.
 
+The final design consists of two symmetrical Pratt trusses constructed from ASTM A36 steel with hollow rectangular cross sections.
 
-This is how I solved the problem:
+## Engineering Design and Calculations
 
-```python
-import numpy as np
-import matplotlib.pyplot as plt
+The following PDF documents my design process, including:
 
-x = np.linspace(0, 10, 500)
-plt.plot(x, np.sin(x), label="sin(x)")
-plt.plot(x, np.cos(x), label="cos(x)")
-plt.legend()
-```
+- Preliminary sketches and truss configuration selection
+- Dimensioned drawings and free-body diagrams
+- Member force analysis
+- Material and cross-sectional geometry comparisons
+- Structural rigidity verification
+- Structural mass and self-weight calculations
+- Yielding and buckling analyses
+- Vertical deflection analysis
+- Design iterations and final engineering drawings
+- Engineering recommendations
 
-Aenean tincidunt aliquam arcu, in euismod dui dapibus eu. In placerat, mi et ultrices consequat, quam ligula cursus mauris, in semper neque nibh at est. Maecenas hendrerit dignissim porta. Phasellus nec fringilla dolor. Etiam efficitur nisi sit amet velit pharetra feugiat. Etiam ultrices turpis at leo semper, eleifend scelerisque neque malesuada. Aliquam molestie congue rhoncus. Donec blandit neque dolor, nec tristique mi pretium ac. Mauris tincidunt ullamcorper magna, nec pellentesque mi sagittis quis.
+[View Complete Engineering Design and Calculations (PDF)](./bridge-calculations.pdf)
 
+## Computational Analysis
 
+The actual and virtual member forces were calculated using static equilibrium equations. Google Sheets was then used to organize these values and calculate the vertical deflection of the bridge using the unit-load method. The complete spreadsheet, including the formulas and intermediate calculations, is linked below for reference and verification.
+
+[View Structural Analysis and Deflection Spreadsheet](https://drive.google.com/file/d/1y7oW1v6q-0OZUCFw5bGdIVJjY47iboG3/view?usp=sharing)
