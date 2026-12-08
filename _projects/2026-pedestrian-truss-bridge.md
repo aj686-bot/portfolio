@@ -19,6 +19,22 @@ Throughout this project, I compared different truss configurations, materials, a
 
 The final design consists of two symmetrical Pratt trusses constructed from ASTM A36 steel with hollow rectangular cross sections.
 
+## Final Design and Results
+
+The Pratt truss configuration was selected to reduce the risk of buckling in longer diagonal members. Hollow rectangular cross sections were selected because they provide buckling resistance while reducing structural mass by approximately 74.8% compared to solid rectangular cross sections.
+
+| Parameter | Final Design | Requirement |
+|---|---:|---:|
+| Bridge span | 12 m | 12 m |
+| Truss height | 2.5 m | 2–3 m |
+| Bridge width | 2 m | 2 m |
+| Pedestrian load | 30 kN | 30 kN |
+| Minimum factor of safety | 2.58 | 2.0 |
+| Vertical deflection | 1.97 mm | Maximum 25 mm |
+| Total truss mass | 409.17 kg | Minimize |
+
+The final design satisfies all specified requirements within the planar truss model. Further optimization could involve using smaller cross sections for members experiencing tension or relatively small compressive forces.
+
 ## Engineering Design and Calculations
 
 The following PDF documents my design process, including:
