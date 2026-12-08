@@ -5,8 +5,8 @@ description: Class project for ENGRD 2020
 technologies:
   - None
 featured: true   # change to true to always show this project on your home page
-image: /assets/images/function-graph.png
-imagealt: Line plot titled "Analysis of Standard Functions" showing sin(x), cos(x) and 0.1*tan(x) for x from 0 to 10
+image: 	/assets/images/truss-bridge.png
+imagealt: Pratt pedestrian truss bridge design
 ---
 
 ## Project Overview
