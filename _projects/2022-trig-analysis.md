@@ -34,7 +34,7 @@ The following PDF documents my design process, including:
 - Design iterations and final engineering drawings
 - Engineering recommendations
 
-[View Complete Engineering Design Report (PDF)](_projects/bridge-calculations.pdf.pdf)
+[View Complete Engineering Design Report (PDF)](https://aj686-bot.github.io/portfolio/assets/bridge-calculations.pdf)
 
 ## Computational Analysis
 
