@@ -5,7 +5,7 @@ description: Class project for ENGRD 2020
 technologies:
   - None
 featured: true   # change to true to always show this project on your home page
-image: 	/assets/images/bridge.png
+image: 	/assets/images/bridge1.png
 imagealt: Pratt pedestrian truss bridge design
 ---
 
